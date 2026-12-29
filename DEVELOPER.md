@@ -4,7 +4,7 @@
 
 1. `./run.sh` harvests data into `data/` with [steerage](https://github.com/wpbonelli/steerage), then renders the skill examples. Pass step names to run only those (`./run.sh pairs eras`). `uvx --from git+https://github.com/wpbonelli/steerage steerage --help` lists the steps and settings.
 2. Read `data/compact_revisions.txt`, `data/themes.md`, `data/pr_body_diffs.md` and `data/eras.md` for new patterns.
-3. Edit `claude/CLAUDE.md` and the skills by hand. Nothing writes them automatically.
+3. Edit `agents/AGENTS.md` and the skills by hand. Nothing writes them automatically.
 
 `run.sh` sets the date I started using agents and skips this repo's own transcripts. To try steerage changes before pushing them, set `STEERAGE` to a local checkout: `STEERAGE=../steerage ./run.sh`.
 
@@ -12,7 +12,7 @@ The full GitHub fetch takes tens of minutes. Past years are cached under `data/s
 
 ## Examples
 
-`scripts/build_examples.py` renders `claude/skills/*/examples/` from `data/pairs.jsonl`. Only public repos are used. Regenerating changes which examples are picked whenever new PRs come in, so a diff there is expected.
+`scripts/build_examples.py` renders `agents/skills/*/examples/` from `data/pairs.jsonl`. Only public repos are used. Regenerating changes which examples are picked whenever new PRs come in, so a diff there is expected.
 
 Examples name no people or repos. Headings carry only the title, and these become `some_user`:
 

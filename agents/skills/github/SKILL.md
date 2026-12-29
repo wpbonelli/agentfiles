@@ -33,7 +33,7 @@ Tone: plain, first person where natural, occasionally wry. Abbreviations are fin
 
 Before writing anything longer than a few lines, read `examples/pr-descriptions.md` unless the repository follows different conventions. For my formatting, length and how I reference issues, read `examples/own-pr-descriptions.md`, descriptions I wrote before using agents. Don't copy their hedges ("I think", "maybe"), opinions, questions to reviewers or notes on future work; I add those myself. Where they disagree with the rules above, the rules win.
 
-Keep the "Generated with Claude Code" footer on PRs you create. I remove it myself after editing the description by hand, so its absence means I've edited it.
+Keep the agent attribution footer on PRs you create (e.g. "Generated with ..."). I remove it myself after editing the description by hand, so its absence means I've edited it.
 
 When updating an existing description I've edited, keep my wording, format and tone, and change only what the new commits require. Don't re-add the footer.
 
@@ -54,7 +54,7 @@ Do not make comments, replies, or discussion posts unless I explicitly instruct 
 I may ask you to *edit* a conversational post in some way after I've already made it, e.g. to rephrase some text or correct an error. This will be precise.
 
 I may also ask you to help me think through and draft
-a conversational post. In this case, show the drafts to me, do not post them yourself. If I ask you to copy content to the clipboard (`pbcopy`), do it without a title line.
+a conversational post. In this case, show the drafts to me, do not post them yourself. If I ask you to copy content to the clipboard, do it without a title line.
 
 Conversation is more casual than commits/PR: lowercase starts are fine, for example. Leave any hedges of mine like "IMO", "I think", "maybe I'm missing something", etc, in place unless they are no longer appropriate. Lead with the point. Use bullets for multiple suggestions. Quote the line being replied to with `>`. Don't pretend to any more understanding than I have.
 
